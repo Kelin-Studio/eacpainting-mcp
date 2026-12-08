@@ -1,0 +1,16 @@
+{
+  "name": "eacpainting",
+  "description": "EAC Painting, high-access painting and facade work in Singapore",
+  "owner": {
+    "name": "EAC Painting",
+    "url": "https://www.eacpainting.com",
+    "email": "eacpainting@pm.me"
+  },
+  "plugins": [
+    {
+      "name": "eacpainting",
+      "source": "./",
+      "description": "EAC Painting, high-access painting and facade work in Singapore"
+    }
+  ]
+}

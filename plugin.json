@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "eacpainting",
+  "version": "1.0.0",
+  "description": "EAC Painting Singapore: services, areas, past projects, FAQs and painting guides, plus an enquiry sent with your consent. No sign-in.",
+  "author": {
+    "name": "EAC Painting",
+    "url": "https://www.eacpainting.com",
+    "email": "eacpainting@pm.me"
+  },
+  "homepage": "https://www.eacpainting.com",
+  "repository": "https://github.com/Kelin-Studio/eacpainting-mcp",
+  "license": "MIT",
+  "keywords": [
+    "painting",
+    "singapore",
+    "hdb",
+    "condo",
+    "facade",
+    "rope-access",
+    "waterproofing",
+    "high-rise"
+  ],
+  "extensions": {
+    "com.eacpainting": {
+      "mcp": {
+        "public": "https://www.eacpainting.com/api/mcp"
+      },
+      "serverCard": "https://www.eacpainting.com/.well-known/mcp/server-card.json",
+      "llms": "https://www.eacpainting.com/llms.txt",
+      "agents": "https://www.eacpainting.com/agents.md"
+    }
+  }
+}

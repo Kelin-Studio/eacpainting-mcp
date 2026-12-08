@@ -1,0 +1,11 @@
+{
+  "name": "eacpainting",
+  "version": "1.0.0",
+  "description": "EAC Painting, high-access painting and facade work in Singapore",
+  "mcpServers": {
+    "eacpainting": {
+      "httpUrl": "https://www.eacpainting.com/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.eacpainting/mcp",
+  "title": "EAC Painting Singapore",
+  "description": "Singapore high-access painting: services, projects, FAQs, guides and enquiries. No sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/Kelin-Studio/eacpainting-mcp",
+  "repository": {
+    "url": "https://github.com/Kelin-Studio/eacpainting-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Kelin-Studio/eacpainting-mcp/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.eacpainting.com/api/mcp"
+    }
+  ]
+}

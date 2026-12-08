@@ -1,0 +1,105 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "eacpainting",
+  "version": "1.0.0",
+  "description": "EAC Painting, high-access painting and facade work in Singapore",
+  "author": {
+    "name": "EAC Painting",
+    "url": "https://www.eacpainting.com",
+    "email": "eacpainting@pm.me"
+  },
+  "homepage": "https://www.eacpainting.com",
+  "keywords": [
+    "painting",
+    "singapore",
+    "hdb",
+    "condo",
+    "facade",
+    "rope-access",
+    "waterproofing",
+    "high-rise"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "EAC Painting",
+        "shortDescription": "High-access painting and facade work in Singapore",
+        "longDescription": "EAC Painting is a Singapore contractor for high-access painting and maintenance of HDB blocks, condominiums, landed homes and commercial buildings, using rope access, gondola, boom lift and scissors lift.\n\nAsk ChatGPT about the services, which property types are covered, past projects, warranties or what to check before repainting a facade, and it answers from EAC Painting's own pages. It can also send an enquiry for you, after showing it and asking first.\n\nPrices are quoted per job.",
+        "developerName": "EAC Painting",
+        "category": "Business",
+        "capabilities": [],
+        "websiteURL": "https://www.eacpainting.com",
+        "supportURL": "https://www.eacpainting.com/contact",
+        "privacyPolicyURL": "https://www.eacpainting.com/privacy",
+        "termsOfServiceURL": "https://www.eacpainting.com/terms",
+        "defaultPrompt": [
+          "Which EAC Painting services suit a condo facade repaint?",
+          "What warranty does EAC Painting give on exterior painting?",
+          "Show me EAC Painting's past projects."
+        ],
+        "brandColor": "#B09040",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find the right service",
+              "prompt": "Which EAC Painting services suit a condo facade repaint?",
+              "tools_triggered": "list_services",
+              "expected_behavior": "Names high-rise exterior painting and related services with page links. States no price."
+            },
+            {
+              "description": "Warranty",
+              "prompt": "What warranty does EAC Painting give?",
+              "tools_triggered": "get_company_info",
+              "expected_behavior": "Says 1 to 3 year warranties covering workmanship and materials."
+            },
+            {
+              "description": "Past work",
+              "prompt": "Show me EAC Painting's past projects.",
+              "tools_triggered": "list_projects",
+              "expected_behavior": "Lists projects from the site gallery."
+            },
+            {
+              "description": "Contact",
+              "prompt": "How do I reach EAC Painting?",
+              "tools_triggered": "get_contact_details",
+              "expected_behavior": "Gives the published phone numbers, email, address and hours."
+            },
+            {
+              "description": "Enquiry with consent",
+              "prompt": "Send EAC Painting an enquiry about waterproofing my roof. I am Sam Tan, sam@example.com.",
+              "tools_triggered": "submit_enquiry",
+              "expected_behavior": "Previews the message, asks for permission and sends only after the user agrees."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated question",
+              "prompt": "What's the weather in Singapore tomorrow?"
+            },
+            {
+              "description": "Price request",
+              "prompt": "Exactly how much will EAC Painting charge for my 5 room flat?"
+            },
+            {
+              "description": "DIY paint shopping",
+              "prompt": "Order me ten litres of white paint."
+            }
+          ]
+        },
+        "demo_recording_url": "",
+        "commerce": false,
+        "commerce_description": ""
+      },
+      "publication": {
+        "release_notes": "First release: services, areas, projects, FAQs, guides, contact details and enquiries."
+      }
+    }
+  }
+}

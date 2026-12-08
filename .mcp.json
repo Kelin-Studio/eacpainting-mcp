@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "eacpainting": {
+      "type": "http",
+      "url": "https://www.eacpainting.com/api/mcp"
+    }
+  }
+}
